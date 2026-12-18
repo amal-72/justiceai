@@ -1,0 +1,58 @@
+{"id": "q001", "texte": "Quel est l'âge minimum pour se marier et comment obtenir une dérogation pour une mineure ?", "etiquette": "mariage"}
+{"id": "q002", "texte": "Un père peut-il marier sa fille majeure sans son accord ?", "etiquette": "mariage"}
+{"id": "q003", "texte": "Mon mari veut prendre une seconde épouse. Doit-il obtenir mon accord ou celui du tribunal ?", "etiquette": "mariage"}
+{"id": "q004", "texte": "À qui appartient la dot (sadaq) et peut-elle être réclamée après le mariage ?", "etiquette": "mariage"}
+{"id": "q005", "texte": "Comment les époux peuvent-ils prévoir un régime pour les biens acquis pendant le mariage ?", "etiquette": "mariage"}
+{"id": "q006", "texte": "Des Marocains se sont mariés à l'étranger selon la loi locale. Quelles formalités doivent-ils accomplir ?", "etiquette": "mariage"}
+{"id": "q007", "texte": "Quelle procédure suivre pour un divorce par consentement mutuel ?", "etiquette": "divorce"}
+{"id": "q008", "texte": "Une épouse veut divorcer à cause de désaccords graves et persistants. Quelle voie judiciaire peut-elle utiliser ?", "etiquette": "divorce"}
+{"id": "q009", "texte": "Mon mari est en prison depuis plusieurs années. Puis-je demander le divorce ?", "etiquette": "divorce"}
+{"id": "q010", "texte": "Quels droits financiers l'épouse conserve-t-elle après un divorce prononcé à l'initiative du mari ?", "etiquette": "divorce"}
+{"id": "q011", "texte": "Qu'est-ce que le divorce moyennant compensation (khol') et dans quelles conditions est-il possible ?", "etiquette": "divorce"}
+{"id": "q012", "texte": "La mère qui se remarie perd-elle la garde de ses enfants ?", "etiquette": "garde"}
+{"id": "q013", "texte": "À partir de quel âge un enfant peut-il choisir le parent chez qui il vivra après le divorce ?", "etiquette": "garde"}
+{"id": "q014", "texte": "Le père refuse de payer la pension de ses enfants. Comment est-elle fixée et comment la réclamer ?", "etiquette": "pension"}
+{"id": "q015", "texte": "Comment établir la filiation d'un enfant né pendant la période des fiançailles ?", "etiquette": "filiation"}
+{"id": "q016", "texte": "Un mari soupçonne que l'enfant de son épouse n'est pas le sien. Comment peut-il contester la paternité ?", "etiquette": "filiation"}
+{"id": "q017", "texte": "Après le décès du père, qui est le tuteur légal des enfants mineurs ?", "etiquette": "tutelle"}
+{"id": "q018", "texte": "Quelle part de son patrimoine une personne peut-elle léguer par testament ?", "etiquette": "testament"}
+{"id": "q019", "texte": "Un homme décède en laissant son épouse, deux fils et une fille. Comment se répartit sa succession ?", "etiquette": "succession"}
+{"id": "q021", "texte": "Mon employeur m'a licencié sans préavis. Quels sont mes droits ?", "etiquette": "hors_sujet"}
+{"id": "q022", "texte": "Le bailleur refuse de me rendre mon dépôt de garantie après la fin du bail.", "etiquette": "hors_sujet"}
+{"id": "q023", "texte": "Quelle peine encourt une personne qui commet un vol à l'étalage ?", "etiquette": "hors_sujet"}
+{"id": "s001", "texte": "Quels documents faut-il réunir pour constituer le dossier de mariage ?", "etiquette": "mariage"}
+{"id": "s002", "texte": "Un homme peut-il épouser la sœur de sa femme ?", "etiquette": "mariage"}
+{"id": "s003", "texte": "Une musulmane peut-elle épouser un non-musulman ?", "etiquette": "mariage"}
+{"id": "s004", "texte": "Un mariage peut-il être conclu par procuration ?", "etiquette": "mariage"}
+{"id": "s005", "texte": "Peut-on se faire rendre les cadeaux offerts à sa fiancée si les fiançailles sont rompues ?", "etiquette": "mariage"}
+{"id": "s006", "texte": "Un couple marié sans acte peut-il faire reconnaître son mariage par le tribunal ?", "etiquette": "mariage"}
+{"id": "s007", "texte": "Une épouse peut-elle imposer une clause interdisant à son mari de prendre une seconde épouse ?", "etiquette": "mariage"}
+{"id": "s008", "texte": "Un divorce prononcé sous l'effet de la colère ou de l'ivresse est-il valable ?", "etiquette": "divorce"}
+{"id": "s009", "texte": "Que vaut un divorce prononcé « trois fois » d'un coup ?", "etiquette": "divorce"}
+{"id": "s010", "texte": "Mon mari a quitté le domicile et personne ne connaît son adresse : comment demander le divorce ?", "etiquette": "divorce"}
+{"id": "s011", "texte": "Mon mari est atteint d'une maladie incurable : puis-je demander le divorce ?", "etiquette": "divorce"}
+{"id": "s012", "texte": "Après un divorce révocable, le mari peut-il reprendre son épouse ?", "etiquette": "divorce"}
+{"id": "s013", "texte": "Peut-on faire appel d'un jugement de divorce ?", "etiquette": "divorce"}
+{"id": "s014", "texte": "Quelle est la durée de la viduité (idda) d'une veuve ?", "etiquette": "divorce"}
+{"id": "s015", "texte": "Combien de temps dure l'idda d'une femme divorcée enceinte ?", "etiquette": "divorce"}
+{"id": "s016", "texte": "Qui obtient la garde si ni le père ni la mère ne veut la prendre ?", "etiquette": "garde"}
+{"id": "s017", "texte": "Comment s'organise le droit de visite du parent qui n'a pas la garde ?", "etiquette": "garde"}
+{"id": "s018", "texte": "Un parent peut-il emmener l'enfant en voyage à l'étranger sans l'accord de l'autre ?", "etiquette": "garde"}
+{"id": "s019", "texte": "Une mère qui déménage dans une autre ville perd-elle la garde ?", "etiquette": "garde"}
+{"id": "s020", "texte": "Jusqu'à quel âge le père doit-il verser la pension à sa fille ?", "etiquette": "pension"}
+{"id": "s021", "texte": "Peut-on demander la révision d'une pension alimentaire six mois après le jugement ?", "etiquette": "pension"}
+{"id": "s022", "texte": "Qui doit assurer le logement de l'enfant placé sous garde ?", "etiquette": "pension"}
+{"id": "s023", "texte": "Un enfant naît cinq mois après le mariage : sa filiation paternelle est-elle établie ?", "etiquette": "filiation"}
+{"id": "s024", "texte": "Un père peut-il reconnaître un enfant né hors mariage ?", "etiquette": "filiation"}
+{"id": "s025", "texte": "L'adoption produit-elle les effets de la filiation légitime ?", "etiquette": "filiation"}
+{"id": "s026", "texte": "À partir de quel montant le tuteur légal est-il soumis au contrôle du juge ?", "etiquette": "tutelle"}
+{"id": "s027", "texte": "Le tuteur peut-il vendre un bien d'un mineur sans autorisation ?", "etiquette": "tutelle"}
+{"id": "s028", "texte": "Peut-on faire un testament au profit d'un de ses héritiers ?", "etiquette": "testament"}
+{"id": "s029", "texte": "Quelle forme doit avoir un testament pour être valable ?", "etiquette": "testament"}
+{"id": "s030", "texte": "Un héritier qui a tué le défunt peut-il hériter ?", "etiquette": "succession"}
+{"id": "s031", "texte": "Comment créer une SARL au Maroc ?", "etiquette": "hors_sujet"}
+{"id": "s032", "texte": "Quelle est la durée légale du préavis de démission ?", "etiquette": "hors_sujet"}
+{"id": "s033", "texte": "Quelle amende encourt-on pour un excès de vitesse ?", "etiquette": "hors_sujet"}
+{"id": "s034", "texte": "Mon enfant né d'une mère marocaine et d'un père étranger a-t-il la nationalité marocaine ?", "etiquette": "hors_sujet"}
+{"id": "s035", "texte": "Quelles sont les conditions pour prendre en charge un enfant abandonné (kafala) ?", "etiquette": "hors_sujet"}
+{"id": "s036", "texte": "Comment contester une décision de l'administration fiscale ?", "etiquette": "hors_sujet"}
