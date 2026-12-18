@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+qdrant_storage/
+pgdata/
+_a_supprimer/
+data/raw/
+*.pyc
