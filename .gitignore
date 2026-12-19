@@ -5,3 +5,5 @@ pgdata/
 _a_supprimer/
 data/raw/
 *.pyc
+mlflow.db
+mlruns/

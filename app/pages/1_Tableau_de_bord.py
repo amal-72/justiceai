@@ -50,14 +50,14 @@ st.header("3. Classificateur de thèmes")
 st.caption("Test : 58 questions écrites à la main, 8 thèmes. Un écart de 1 à 3 questions n'est pas significatif.")
 clf = pd.DataFrame([
     ("Référence (classe majoritaire)", 0.155, None),
-    ("TF-IDF + SVM", 0.810, 0.848),
+    ("TF-IDF + SVM", 0.793, 0.817),
     ("CamemBERT (10 époques)", 0.879, 0.891),
     ("e5 + régression logistique (retenu)", 0.897, 0.908),
 ], columns=["Modèle", "Accuracy", "F1 macro"]).set_index("Modèle")
 c1, c2 = st.columns(2)
 c1.dataframe(clf, use_container_width=True)
 c2.bar_chart(clf.drop(index="Référence (classe majoritaire)")[["Accuracy"]].sort_values("Accuracy"))
-st.caption("Le SVM a été mesuré sur les données non nettoyées (676 questions), les deux autres sur les 664 propres.")
+st.caption("Les trois modèles sont entraînés sur les mêmes 664 questions nettoyées. Résultats suivis dans MLflow.")
 
 st.header("4. Temps de réponse et refus")
 LOTS = {"5 articles": "data/eval/reponses_brutes.jsonl", "8 articles": "data/eval/reponses_k8.jsonl",
