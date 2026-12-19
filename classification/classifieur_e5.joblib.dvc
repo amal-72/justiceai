@@ -1,0 +1,5 @@
+outs:
+- md5: 99d0460ded681391cf92669428860149
+  size: 26164
+  hash: md5
+  path: classifieur_e5.joblib
