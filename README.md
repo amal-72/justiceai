@@ -35,7 +35,7 @@ Limites : jeux de test petits, réglages choisis sur les mêmes 19 questions, er
 cd justiceai
 .\.venv\Scripts\Activate.ps1
 . .\demarrer.ps1
-streamlit run app\streamlit_app.py
+streamlit run app\Assistant.py
 uvicorn api.main:app --port 8000
 docker compose -f docker-compose.yml -f docker-compose.monitoring.yml up -d
 python -m pytest tests -q
@@ -43,4 +43,5 @@ python -m pytest tests -q
 
 ## Données et modèle
 Le classificateur et les données d'entraînement volumineuses sont versionnés avec DVC (stockage local, dossier justiceai_dvc_stockage à côté du projet). dvc pull les restaure sur la machine d'origine. Le classificateur peut être régénéré avec python classification\finaliser_classif.py.
+
 
